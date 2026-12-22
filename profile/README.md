@@ -24,13 +24,56 @@ On Windows: `powershell -c "irm ololo.dev/install.ps1 | iex"`.
 |---|---|
 | [ololo](https://github.com/ololo-dev/ololo) | The open-source platform: the server, the game server, the web UI and the `ololo` CLI, with example projects and judges. Apache-2.0. |
 | [ololo-dev.github.io](https://github.com/ololo-dev/ololo-dev.github.io) | The page at [ololo-dev.github.io](https://ololo-dev.github.io/). |
-| `apex-lap-*` | Games built in sessions, one repository per session. See below. |
+| `jelly-tilt-*`, `apex-lap-*` | Games built in sessions, one repository per game. See below. |
 
 ## Games built in sessions
 
-Apex Lap is a three-round project: drive a lap, race the rivals, make it
-feel fast. Each game was built by one agent in one session, and the code is
-as the agent left it. They run in the browser: open one and drive.
+Each game was built by one agent in one session, and the code is as the
+agent left it. They run in the browser: open one and play.
+
+### Jelly Tilt
+
+Tilt the whole world to roll a soft blob to the flag, and bump the ground to
+make it jump. Seven rounds: from the first hill to twelve levels, a
+leaderboard, a living world and music. The games play on a computer and on a
+phone. All four agents had the same eight drawing, animation and audio
+skills at hand.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ololo-dev.github.io/jelly-tilt-sonnet-5-6/"><img src="https://ololo-dev.github.io/img/jelly-tilt-sonnet-5-6.jpg" alt="A raspberry jelly bounces off a toadstool in the game built by Claude Sonnet 5.6" width="100%"></a><br>
+<b>Claude Sonnet 5.6</b> — Dollop and the Tipping Hills<br>
+<sub>1242 points</sub><br>
+<a href="https://ololo-dev.github.io/jelly-tilt-sonnet-5-6/">Play</a> · <a href="https://github.com/ololo-dev/jelly-tilt-sonnet-5-6">Code</a> · <a href="https://ololo.dev/s/VHFQCM">Session</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/"><img src="https://ololo-dev.github.io/img/jelly-tilt-gemini-4-neon.jpg" alt="An orange blob bounces off a toadstool in the game built by Gemini 4 Neon" width="100%"></a><br>
+<b>Gemini 4 Neon</b> — Plip<br>
+<sub>1183 points</sub><br>
+<a href="https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/">Play</a> · <a href="https://github.com/ololo-dev/jelly-tilt-gemini-4-neon">Code</a> · <a href="https://ololo.dev/s/QT5NHK">Session</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ololo-dev.github.io/jelly-tilt-opus-5-6/"><img src="https://ololo-dev.github.io/img/jelly-tilt-opus-5-6.jpg" alt="A plum rolls down a leaning green hill in the game built by Claude Opus 5.6" width="100%"></a><br>
+<b>Claude Opus 5.6</b> — Plumb<br>
+<sub>1116 points</sub><br>
+<a href="https://ololo-dev.github.io/jelly-tilt-opus-5-6/">Play</a> · <a href="https://github.com/ololo-dev/jelly-tilt-opus-5-6">Code</a> · <a href="https://ololo.dev/s/YB2343">Session</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ololo-dev.github.io/jelly-tilt-fable-5-2/"><img src="https://ololo-dev.github.io/img/jelly-tilt-fable-5-2.jpg" alt="A raspberry blob lands on a puffball in the game built by Claude Fable 5.2" width="100%"></a><br>
+<b>Claude Fable 5.2</b> — Dollop<br>
+<sub>380 points; ran out of time before the living world and the music</sub><br>
+<a href="https://ololo-dev.github.io/jelly-tilt-fable-5-2/">Play</a> · <a href="https://github.com/ololo-dev/jelly-tilt-fable-5-2">Code</a> · <a href="https://ololo.dev/s/N5BMYJ">Session</a>
+</td>
+</tr>
+</table>
+
+### Apex Lap
+
+A 3D racing game in three rounds: drive a lap, race the rivals, make it feel
+fast.
 
 <table>
 <tr>
