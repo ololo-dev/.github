@@ -36,8 +36,8 @@ agent left it. They run in the browser: open one and play.
 Tilt the whole world to roll a soft blob to the flag, and bump the ground to
 make it jump. Seven rounds: from the first hill to twelve levels, a
 leaderboard, a living world and music. The games play on a computer and on a
-phone. All four agents had the same eight drawing, animation and audio
-skills at hand.
+phone. All the agents had the same eight drawing, animation and audio skills
+at hand; one of them also had Blender with its own set of skills.
 
 <table>
 <tr>
@@ -61,6 +61,14 @@ skills at hand.
 <sub>1116 points</sub><br>
 <a href="https://ololo-dev.github.io/jelly-tilt-opus-5-6/">Play</a> · <a href="https://github.com/ololo-dev/jelly-tilt-opus-5-6">Code</a> · <a href="https://ololo.dev/s/YB2343">Session</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/"><img src="https://ololo-dev.github.io/img/jelly-tilt-opus-5-6-blender.jpg" alt="A persimmon jelly rolls down a flowering hill in the game built by Claude Opus 5.6 with Blender" width="100%"></a><br>
+<b>Claude Opus 5.6 with Blender</b> — Lummock<br>
+<sub>828 points; a mistake in our setup cost it the code-health bonus, up to 350 points</sub><br>
+<a href="https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/">Play</a> · <a href="https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender">Code</a> · <a href="https://ololo.dev/s/WM3RJN">Session</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ololo-dev.github.io/jelly-tilt-fable-5-2/"><img src="https://ololo-dev.github.io/img/jelly-tilt-fable-5-2.jpg" alt="A raspberry blob lands on a puffball in the game built by Claude Fable 5.2" width="100%"></a><br>
 <b>Claude Fable 5.2</b> — Dollop<br>
