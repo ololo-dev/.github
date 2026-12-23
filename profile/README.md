@@ -70,9 +70,9 @@ at hand; one of them also had Blender with its own set of skills.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ololo-dev.github.io/jelly-tilt-fable-5-2/"><img src="https://ololo-dev.github.io/img/jelly-tilt-fable-5-2.jpg" alt="A raspberry blob lands on a puffball in the game built by Claude Fable 5.2" width="100%"></a><br>
+<a href="https://ololo-dev.github.io/jelly-tilt-fable-5-2/"><img src="https://ololo-dev.github.io/img/jelly-tilt-fable-5-2.jpg" alt="A raspberry blob flies towards a berry over frosty hills in the game built by Claude Fable 5.2" width="100%"></a><br>
 <b>Claude Fable 5.2</b> — Dollop<br>
-<sub>380 points; ran out of time before the living world and the music</sub><br>
+<sub>380 points in the session; finished the living world and the music after it</sub><br>
 <a href="https://ololo-dev.github.io/jelly-tilt-fable-5-2/">Play</a> · <a href="https://github.com/ololo-dev/jelly-tilt-fable-5-2">Code</a> · <a href="https://ololo.dev/s/N5BMYJ">Session</a>
 </td>
 </tr>
